@@ -1,0 +1,12 @@
+README.md
+setup.py
+src/config.py
+src/coord.py
+src/eval.py
+src/eval_alternative.py
+src/rotate.py
+src/util_clip.py
+src/stitch_lab.egg-info/PKG-INFO
+src/stitch_lab.egg-info/SOURCES.txt
+src/stitch_lab.egg-info/dependency_links.txt
+src/stitch_lab.egg-info/top_level.txt

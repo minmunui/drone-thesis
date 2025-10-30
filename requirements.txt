@@ -1,0 +1,16 @@
+# 필수 패키지
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+matplotlib>=3.3.0
+numpy>=1.21.0
+pillow>=8.0.0
+ftfy
+regex
+tqdm
+
+# CLIP (Git에서 설치)
+# pip install git+https://github.com/openai/CLIP.git
+
+# Segment Anything (Git에서 설치)  
+# pip install git+https://github.com/facebookresearch/segment-anything.git
